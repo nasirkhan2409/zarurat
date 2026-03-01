@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zaroorat - Premium Home Services Directory</title>
+    <meta name="description" content="Pakistan's most trusted network of electricians, plumbers, and handymen. Book in 60 seconds.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Floating Header -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <i class="ph ph-house-line"></i>
+                    <i class="ph-fill ph-map-pin pin-indicator"></i>
+                </div>
+                <span>Zaroorat</span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#categories">Find a Pro</a>
+                <a href="#how-it-works">How it Works</a>
+                <a href="#emergency" class="nav-emergency">
+                    <span class="red-glow"></span>
+                    Emergency
+                </a>
+            </nav>
+            
+            <a href="#login" class="btn btn-login liquid-btn">For Professionals</a>
+        </div>
+    </header>
+
+    <!-- Floating Money-back Guarantee Badge -->
+    <div class="floating-badge">
+        <i class="ph-fill ph-shield-check"></i>
+        <span>Money-back Guarantee</span>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero reveal">
+        <!-- Background Animation -->
+        <div class="hero-bg">
+            <div class="bg-image"></div>
+            <div class="bg-overlay"></div>
+        </div>
+        
+        <div class="container hero-content">
+            <h1 class="main-title">Ghar ki har mushkil ka hal, <span class="highlight">Verified.</span></h1>
+            <p class="sub-text">Pakistan’s most trusted network of electricians, plumbers, and handymen. Book in 60 seconds.</p>
+            
+            <!-- Bento Search Bar -->
+            <div class="bento-search">
+                <div class="search-item input-item">
+                    <i class="ph ph-magnifying-glass"></i>
+                    <input type="text" placeholder="What do you need help with? e.g. AC Repair">
+                </div>
+                <div class="search-divider"></div>
+                <div class="search-item select-item">
+                    <i class="ph ph-map-pin"></i>
+                    <select>
+                        <option value="" disabled selected hidden>Select Area/City</option>
+                        <option value="karachi">Karachi</option>
+                        <option value="lahore">Lahore</option>
+                        <option value="islamabad">Islamabad</option>
+                    </select>
+                </div>
+                <button class="btn btn-primary liquid-btn search-btn">Search Pros</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instant Categories -->
+    <section id="categories" class="categories section reveal">
+        <div class="container">
+            <div class="section-header">
+                <h2>Browse Categories</h2>
+                <p>Find the right expert for your immediate needs</p>
+            </div>
+            
+            <div class="category-grid">
+                <a href="#" class="category-card">
+                    <div class="icon-wrapper bg-blue">
+                        <i class="ph-fill ph-lightning"></i>
+                    </div>
+                    <h3>Electrician</h3>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="icon-wrapper bg-cyan">
+                        <i class="ph-fill ph-drop"></i>
+                    </div>
+                    <h3>Plumber</h3>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="icon-wrapper bg-teal">
+                        <i class="ph-fill ph-snowflake"></i>
+                    </div>
+                    <h3>AC Repair</h3>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="icon-wrapper bg-purple">
+                        <i class="ph-fill ph-paint-roller"></i>
+                    </div>
+                    <h3>Painter</h3>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="icon-wrapper bg-orange">
+                        <i class="ph-fill ph-hammer"></i>
+                    </div>
+                    <h3>Carpenter</h3>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="icon-wrapper bg-green">
+                        <i class="ph-fill ph-sparkle"></i>
+                    </div>
+                    <h3>Cleaning</h3>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top Rated Experts -->
+    <section class="experts section bg-light reveal">
+        <div class="container">
+            <div class="section-header">
+                <h2>Top Rated Experts</h2>
+                <p>Trusted professionals near you with proven track records</p>
+            </div>
+            
+            <div class="experts-grid">
+                <!-- Card 1 -->
+                <div class="expert-card">
+                    <div class="card-header">
+                        <div class="profile-img">
+                            <img src="https://images.unsplash.com/photo-1540569014015-19a7be504e3a?auto=format&fit=crop&q=80&w=150&h=150" alt="Arshad Khan">
+                            <div class="verified-badge pulse-badge" title="Verified Professional"><i class="ph-fill ph-seal-check"></i></div>
+                        </div>
+                        <div class="profile-info">
+                            <h3>Arshad Khan</h3>
+                            <p class="specialty">Master Electrician</p>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="stats">
+                            <div class="rating">
+                                <i class="ph-fill ph-star"></i>
+                                <span>5.0</span>
+                            </div>
+                            <div class="jobs-done">150+ jobs done</div>
+                        </div>
+                    </div>
+                    <button class="btn btn-outline liquid-btn w-100">View Profile</button>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="expert-card">
+                    <div class="card-header">
+                        <div class="profile-img">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=150&h=150" alt="Sajid Ali">
+                            <div class="verified-badge pulse-badge" title="Verified Professional"><i class="ph-fill ph-seal-check"></i></div>
+                        </div>
+                        <div class="profile-info">
+                            <h3>Sajid Ali</h3>
+                            <p class="specialty">AC Specialist (Expert in Inverters)</p>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="stats">
+                            <div class="rating">
+                                <i class="ph-fill ph-star"></i>
+                                <span>4.9</span>
+                            </div>
+                            <div class="jobs-done">210+ jobs done</div>
+                        </div>
+                    </div>
+                    <button class="btn btn-outline liquid-btn w-100">View Profile</button>
+                </div>
+                
+                <!-- Card 3 -->
+                 <div class="expert-card">
+                    <div class="card-header">
+                        <div class="profile-img">
+                            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&q=80&w=150&h=150" alt="Imran Tariq">
+                            <div class="verified-badge pulse-badge" title="Verified Professional"><i class="ph-fill ph-seal-check"></i></div>
+                        </div>
+                        <div class="profile-info">
+                            <h3>Imran Tariq</h3>
+                            <p class="specialty">Senior Plumber</p>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="stats">
+                            <div class="rating">
+                                <i class="ph-fill ph-star"></i>
+                                <span>4.8</span>
+                            </div>
+                            <div class="jobs-done">95+ jobs done</div>
+                        </div>
+                    </div>
+                    <button class="btn btn-outline liquid-btn w-100">View Profile</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency Section -->
+    <section id="emergency" class="emergency section reveal">
+        <div class="container emergency-container">
+            <div class="emergency-content">
+                <div class="live-indicator">
+                    <span class="neon-dot"></span>
+                    <span class="neon-ring"></span>
+                    LIVE
+                </div>
+                <h2>Paani ki pipe phat gayi ya Bijli chali gayi?</h2>
+                <p>Don't panic! Our rapid response team is on standby for urgent repairs.</p>
+                <div class="emergency-action">
+                    <button class="btn btn-emergency liquid-btn heartbeat-btn">Click for 30-min Emergency Response</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Step Guide -->
+    <section id="how-it-works" class="steps section reveal">
+        <div class="container">
+            <div class="section-header">
+                <h2>How It Works</h2>
+                <p>Your problem solved in 3 simple steps</p>
+            </div>
+            
+            <div class="steps-wrapper">
+                <div class="connection-line-bg"></div>
+                <div class="connection-line-fill" id="scroll-line"></div>
+                
+                <div class="step-items">
+                    <div class="step-item step-reveal">
+                        <div class="step-number-container">
+                            <div class="step-number">1</div>
+                        </div>
+                        <div class="step-content">
+                            <h3>Choose Service</h3>
+                            <p>Select what you need help with from our wide range of categories.</p>
+                        </div>
+                    </div>
+                    <div class="step-item step-reveal">
+                        <div class="step-number-container">
+                            <div class="step-number">2</div>
+                        </div>
+                        <div class="step-content">
+                            <h3>Get Fixed Price</h3>
+                            <p>Receive an upfront, transparent quote before any work begins.</p>
+                        </div>
+                    </div>
+                    <div class="step-item step-reveal">
+                        <div class="step-number-container">
+                            <div class="step-number">3</div>
+                        </div>
+                        <div class="step-content">
+                            <h3>Job Done!</h3>
+                            <p>Relax while our verified professionals sort out your problem safely.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer reveal">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo footer-logo">
+                        <div class="logo-icon">
+                            <i class="ph ph-house-line"></i>
+                            <i class="ph-fill ph-map-pin pin-indicator"></i>
+                        </div>
+                        <span>Zaroorat</span>
+                    </a>
+                    <p class="tagline">"Zaroorat - Mushkil waqt ka sacha saathi."</p>
+                    <div class="socials">
+                        <a href="#"><i class="ph-fill ph-whatsapp-logo"></i></a>
+                        <a href="#"><i class="ph-fill ph-facebook-logo"></i></a>
+                        <a href="#"><i class="ph-fill ph-instagram-logo"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Service Areas</h4>
+                    <ul>
+                        <li><a href="#">Karachi</a></li>
+                        <li><a href="#">Lahore</a></li>
+                        <li><a href="#">Islamabad</a></li>
+                        <li><a href="#">Rawalpindi</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Trust & Safety</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Zaroorat Directory. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
